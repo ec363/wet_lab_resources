@@ -9,7 +9,7 @@ Here are a list of online resources that should help you find information about 
 ### General Reference and Tools
 
 -   Bionumbers - <https://bionumbers.hms.harvard.edu/search.aspx>
--   Calculators - conversions <http://www.genscript.com/conversion.html>, <https://labhacks.net/#calculators>
+-   Calculators - conversions <http://www.genscript.com/conversion.html>, <https://labhacks.net/#calculators>, BiomeBench - free lab calculators <https://biomebench.com>
 -   PCR calculator - <https://ec363.shinyapps.io/pcr_calc/>
 -   Lab Hacks app - <https://apps.apple.com/us/app/lab-hacks/id1462593060#?platform=iphone>
 
